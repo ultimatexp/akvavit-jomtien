@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akvavit Grill & Bar — Scandinavian Beachside Dining | Jomtien, Pattaya</title>
+    <meta name="description"
+        content="Experience authentic Scandinavian cuisine with a tropical twist at Akvavit Grill & Bar. Fresh steaks, smoked salmon, craft cocktails & live music on Jomtien Beach Road, Pattaya.">
+    <meta name="keywords"
+        content="Akvavit, Scandinavian restaurant, Pattaya, Jomtien Beach, grill bar, fine dining, live music, cocktails">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ═══════════════════ STICKY HEADER / NAV ═══════════════════ -->
+    <header id="main-header">
+        <nav class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <img src="images/Logo akvavit.jpg" alt="Akvavit Grill & Bar">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#philosophy">Our Story</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#entertainment">Live Music</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#reservation" class="nav-cta">Book a Table</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+        <!-- Mobile menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#philosophy">Our Story</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#entertainment">Live Music</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#reservation" class="mobile-cta">Book a Table</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ═══════════════════ HERO SECTION ═══════════════════ -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <img src="images/hero_interior.png" alt="Akvavit Grill & Bar Interior" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content" data-parallax="0.3">
+            <p class="hero-tag">Scandinavian Beachside Dining</p>
+            <h1 class="hero-title">
+                <span class="title-line">AKVAVIT</span>
+                <span class="title-sub">GRILL &amp; BAR</span>
+            </h1>
+            <p class="hero-subtitle">Where Nordic tradition meets tropical paradise on Jomtien Beach</p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="#reservation" class="btn btn-outline">Reserve a Table</a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ ABOUT SECTION ═══════════════════ -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal-left">
+                    <img src="images/smoked_salmon.png" alt="Smoked Salmon Dish" loading="lazy">
+                    <div class="about-image-accent"></div>
+                </div>
+                <div class="about-content reveal-right">
+                    <span class="section-tag">Est. Jomtien Beach</span>
+                    <h2 class="section-title">A Taste of<br><em>Scandinavia</em></h2>
+                    <div class="divider"></div>
+                    <p>Nestled along the sun-kissed shores of Jomtien Beach Road, Akvavit Grill & Bar brings the raw,
+                        honest flavors of Scandinavian cuisine to the heart of Pattaya. Our kitchen celebrates the
+                        Nordic tradition of quality ingredients, simple preparation, and bold taste.</p>
+                    <p>From perfectly grilled steaks and slow-cooked lamb stew to our legendary weekly set menus, every
+                        dish is crafted with passion and served with warmth. Step inside and discover a place where
+                        great food, handcrafted cocktails, and beachside vibes come together.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-count="15">0</span>
+                            <span class="stat-label">Years of Tradition</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Signature Dishes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="7">0</span>
+                            <span class="stat-label">Days Open</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ MENU SECTION ═══════════════════ -->
+    <section id="menu" class="section menu">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Curated Selections</span>
+                <h2 class="section-title">The Weekly<br><em>Set Menu</em></h2>
+                <div class="divider divider-center"></div>
+                <p class="section-desc">A rotating celebration of seasonal flavors — soup & main course, crafted fresh
+                    each week</p>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Menu Card 1 -->
+                <div class="menu-card reveal-up" style="--delay: 0.1s">
+                    <div class="menu-card-img">
+                        <img src="images/Notifications_hd_059.jpg" alt="Cauliflower Soup & Pork Fillet Oscar"
+                            loading="lazy">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-category">Weekly Special</div>
+                        <h3>Pork Fillet Oscar</h3>
+                        <p class="menu-desc">Creamy cauliflower soup with truffle oil, followed by grilled pork fillet
+                            with asparagus, bearnaise sauce & grilled prawn</p>
+                        <div class="menu-price">
+                            <span class="price">฿525</span>
+                            <span class="price-note">Set Menu</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Card 2 -->
+                <div class="menu-card reveal-up" style="--delay: 0.2s">
+                    <div class="menu-card-img">
+                        <img src="images/Notifications_hd_023.jpg" alt="French Onion Soup & Beef Rydberg"
+                            loading="lazy">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-category">Nordic Classic</div>
+                        <h3>Beef Rydberg</h3>
+                        <p class="menu-desc">Classic French onion soup with grilled cheese croutons, then diced beef
+                            fillet with butter, onion, mustard crème fraîche & egg yolk</p>
+                        <div class="menu-price">
+                            <span class="price">฿495</span>
+                            <span class="price-note">Set Menu</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Card 3 -->
+                <div class="menu-card reveal-up" style="--delay: 0.3s">
+                    <div class="menu-card-img">
+                        <img src="images/Notifications_hd_025.jpg" alt="Grilled Duck Breast" loading="lazy">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-category">Chef's Pick</div>
+                        <h3>Grilled Duck Breast</h3>
+                        <p class="menu-desc">Potato & leek cream soup followed by marinated duck breast with glazed
+                            vegetables, orange sauce & potato croquettes</p>
+                        <div class="menu-price">
+                            <span class="price">฿485</span>
+                            <span class="price-note">Set Menu</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Card 4 -->
+                <div class="menu-card reveal-up" style="--delay: 0.4s">
+                    <div class="menu-card-img">
+                        <img src="images/Notifications_hd_060.jpg" alt="Steak Louise" loading="lazy">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-category">The Grill</div>
+                        <h3>Steak Louise</h3>
+                        <p class="menu-desc">Creamy potato & leek soup, followed by beef fillet stuffed with Dijon
+                            mustard, onion & radish, home-fried potato & garlic butter</p>
+                        <div class="menu-price">
+                            <span class="price">฿515</span>
+                            <span class="price-note">Set Menu</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Card 5 -->
+                <div class="menu-card reveal-up" style="--delay: 0.5s">
+                    <div class="menu-card-img">
+                        <img src="images/Notifications_hd_026.jpg" alt="Beef Bourguignon" loading="lazy">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-category">Slow Cooked</div>
+                        <h3>Beef Bourguignon</h3>
+                        <p class="menu-desc">Broccoli cream soup with crispy bacon, followed by slow-cooked beef with
+                            red wine, carrots, baby onion & chestnut mushrooms</p>
+                        <div class="menu-price">
+                            <span class="price">฿485</span>
+                            <span class="price-note">Set Menu</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Card 6 -->
+                <div class="menu-card reveal-up" style="--delay: 0.6s">
+                    <div class="menu-card-img">
+                        <img src="images/Notifications_hd_002.jpg" alt="Lamb Stew in Red Wine Sauce" loading="lazy">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-category">Heritage</div>
+                        <h3>Lamb Stew</h3>
+                        <p class="menu-desc">Green pea cream soup with croutons, followed by slow-cooked lamb braised
+                            with onion, carrots, potatoes & herbs in red wine sauce</p>
+                        <div class="menu-price">
+                            <span class="price">฿485</span>
+                            <span class="price-note">Set Menu</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ PHILOSOPHY / PARALLAX BREAK ═══════════════════ -->
+    <section id="philosophy" class="section philosophy">
+        <div class="parallax-bg" data-parallax="0.5">
+            <img src="images/chef_portrait.png" alt="Chef at work" loading="lazy">
+        </div>
+        <div class="philosophy-overlay"></div>
+        <div class="container">
+            <div class="philosophy-grid">
+                <div class="philosophy-main reveal-left">
+                    <span class="section-tag section-tag-light">Our Philosophy</span>
+                    <h2 class="section-title section-title-light">Honest Food,<br><em>Made with Heart</em></h2>
+                    <div class="divider divider-light"></div>
+                    <p class="philosophy-text">At Akvavit, we believe the best meals start with the simplest idea:
+                        quality ingredients, cooked with care. Our Scandinavian heritage taught us that food should be
+                        real — no shortcuts, no pretension.</p>
+                    <p class="philosophy-text">Every steak is grilled to perfection, every soup simmered from scratch,
+                        and every cocktail crafted with fresh tropical fruits. It's the Nordic way — adapted for the
+                        warm, vibrant spirit of Jomtien Beach.</p>
+                </div>
+                <div class="philosophy-cards reveal-right">
+                    <div class="phil-card">
+                        <div class="phil-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                            </svg>
+                        </div>
+                        <h4>Fresh Daily</h4>
+                        <p>Ingredients sourced from local markets every morning</p>
+                    </div>
+                    <div class="phil-card">
+                        <div class="phil-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 6v6l4 2" />
+                            </svg>
+                        </div>
+                        <h4>Slow Crafted</h4>
+                        <p>Hours of slow cooking for deep, rich Scandinavian flavors</p>
+                    </div>
+                    <div class="phil-card">
+                        <div class="phil-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </div>
+                        <h4>Made with Love</h4>
+                        <p>Family recipes passed down through generations</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ GALLERY SECTION ═══════════════════ -->
+    <section id="gallery" class="section gallery">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Moments at Akvavit</span>
+                <h2 class="section-title">The<br><em>Experience</em></h2>
+                <div class="divider divider-center"></div>
+            </div>
+            <div class="gallery-mosaic">
+                <div class="gallery-item gallery-item-large reveal-up">
+                    <img src="images/Notifications_hd_059.jpg" alt="Pork Fillet Oscar" loading="lazy">
+                    <div class="gallery-hover">
+                        <span>Pork Fillet Oscar</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" style="--delay:0.1s">
+                    <img src="images/Notifications_hd_005.jpg" alt="Live Music at Akvavit" loading="lazy">
+                    <div class="gallery-hover">
+                        <span>Live Music Nights</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" style="--delay:0.2s">
+                    <img src="images/Notifications_hd_023.jpg" alt="Beef Rydberg" loading="lazy">
+                    <div class="gallery-hover">
+                        <span>Beef Rydberg</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" style="--delay:0.15s">
+                    <img src="images/Notifications_hd_006.jpg" alt="Live Music Keyboard" loading="lazy">
+                    <div class="gallery-hover">
+                        <span>Musical Evenings</span>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-tall reveal-up" style="--delay:0.25s">
+                    <img src="images/Notifications_hd_026.jpg" alt="Beef Bourguignon" loading="lazy">
+                    <div class="gallery-hover">
+                        <span>Beef Bourguignon</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" style="--delay:0.3s">
+                    <img src="images/smoked_salmon.png" alt="Signature Smoked Salmon" loading="lazy">
+                    <div class="gallery-hover">
+                        <span>Signature Salmon</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ ENTERTAINMENT SECTION ═══════════════════ -->
+    <section id="entertainment" class="section entertainment">
+        <div class="container">
+            <div class="entertainment-grid">
+                <div class="entertainment-content reveal-left">
+                    <span class="section-tag">Every Week</span>
+                    <h2 class="section-title">Live Music<br><em>& Events</em></h2>
+                    <div class="divider"></div>
+                    <p>More than just a restaurant — Akvavit is where Jomtien comes alive. Enjoy live music
+                        performances, dance the evening away, and celebrate special moments with friends old and new.
+                    </p>
+                    <p>From our legendary Taco & Tex-Mex buffet nights to holiday celebrations, there's always something
+                        happening at Akvavit. Come for the food, stay for the atmosphere.</p>
+                    <div class="event-highlights">
+                        <div class="event-item">
+                            <div class="event-dot"></div>
+                            <div>
+                                <strong>Live Band Nights</strong>
+                                <span>Weekly performances</span>
+                            </div>
+                        </div>
+                        <div class="event-item">
+                            <div class="event-dot"></div>
+                            <div>
+                                <strong>Taco & Tex-Mex Buffet</strong>
+                                <span>฿395 — Selected Fridays</span>
+                            </div>
+                        </div>
+                        <div class="event-item">
+                            <div class="event-dot"></div>
+                            <div>
+                                <strong>Beach Happy Hours</strong>
+                                <span>Daily specials on cocktails</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="entertainment-images reveal-right">
+                    <div class="ent-img ent-img-1">
+                        <img src="images/Notifications_hd_003.jpg" alt="Dancing at Akvavit" loading="lazy">
+                    </div>
+                    <div class="ent-img ent-img-2">
+                        <img src="images/Notifications_hd_005.jpg" alt="Live Performers" loading="lazy">
+                    </div>
+                    <div class="ent-img ent-img-3">
+                        <img src="images/Notifications_hd_050.jpg" alt="Taco Night" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ TEAM SECTION ═══════════════════ -->
+    <section class="section team-banner">
+        <div class="team-bg">
+            <img src="images/Notifications_hd_025.jpg" alt="Our Team" loading="lazy">
+            <div class="team-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="team-content reveal-up">
+                <span class="section-tag section-tag-light">Our Family</span>
+                <h2 class="section-title section-title-light">Meet the Team<br><em>Behind Every Dish</em></h2>
+                <div class="divider divider-light divider-center"></div>
+                <p class="team-text">Our dedicated team — from the kitchen to the beachside bar — is committed to making
+                    every visit unforgettable. Warm smiles, genuine hospitality, and a passion for great food.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ RESERVATION SECTION ═══════════════════ -->
+    <section id="reservation" class="section reservation">
+        <div class="container">
+            <div class="reservation-grid">
+                <div class="reservation-info reveal-left">
+                    <span class="section-tag">Your Table Awaits</span>
+                    <h2 class="section-title">Book a<br><em>Table</em></h2>
+                    <div class="divider"></div>
+                    <p>Reserve your spot at Jomtien's favorite Scandinavian grill. Whether it's a romantic dinner, a
+                        family gathering, or a celebration with friends — we have the perfect table for you.</p>
+                    <div class="reservation-details">
+                        <div class="res-detail">
+                            <div class="res-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Location</strong>
+                                <span>Jomtien Beach Road, Soi 3<br>Pattaya, Chon Buri 20150</span>
+                            </div>
+                        </div>
+                        <div class="res-detail">
+                            <div class="res-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 6v6l4 2" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Opening Hours</strong>
+                                <span>Open Daily 10:00 AM – 11:00 PM<br>Kitchen closes at 10:00 PM</span>
+                            </div>
+                        </div>
+                        <div class="res-detail">
+                            <div class="res-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <strong>Reservations</strong>
+                                <span>038 233 672<br>pelle@akvavitjomtien.com</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="reservation-form-wrap reveal-right">
+                    <form class="reservation-form" id="reservation-form">
+                        <h3>Make a Reservation</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="res-name">Full Name</label>
+                                <input type="text" id="res-name" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="res-email">Email</label>
+                                <input type="email" id="res-email" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="res-date">Date</label>
+                                <input type="date" id="res-date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="res-time">Time</label>
+                                <select id="res-time" required>
+                                    <option value="">Select time</option>
+                                    <option>11:00 AM</option>
+                                    <option>12:00 PM</option>
+                                    <option>1:00 PM</option>
+                                    <option>2:00 PM</option>
+                                    <option>5:00 PM</option>
+                                    <option>6:00 PM</option>
+                                    <option>7:00 PM</option>
+                                    <option>8:00 PM</option>
+                                    <option>9:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="res-guests">Guests</label>
+                                <select id="res-guests" required>
+                                    <option value="">How many?</option>
+                                    <option>1 Guest</option>
+                                    <option>2 Guests</option>
+                                    <option>3 Guests</option>
+                                    <option>4 Guests</option>
+                                    <option>5 Guests</option>
+                                    <option>6 Guests</option>
+                                    <option>7+ Guests</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="res-phone">Phone</label>
+                                <input type="tel" id="res-phone" placeholder="+66...">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="res-notes">Special Requests</label>
+                            <textarea id="res-notes" rows="3"
+                                placeholder="Allergies, celebrations, seating preferences..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Confirm Reservation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ CONTACT / MAP SECTION ═══════════════════ -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Find Us</span>
+                <h2 class="section-title">Visit<br><em>Akvavit</em></h2>
+                <div class="divider divider-center"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="map-wrap reveal-left">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3893.5!2d100.8637317!3d12.8970617!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3102968b25baa99d%3A0x72e09dbc5f66e4a2!2sAkvavit%20Grill%20%26%20Bar!5e0!3m2!1sen!2sth!4v1"
+                        width="100%" height="400" style="border:0; border-radius: 12px;" allowfullscreen=""
+                        loading="lazy" title="Akvavit Grill & Bar Location">
+                    </iframe>
+                </div>
+                <div class="contact-cards reveal-right">
+                    <a href="tel:038233672" class="contact-card">
+                        <div class="contact-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                        </div>
+                        <strong>Call Us</strong>
+                        <span>038 233 672</span>
+                    </a>
+                    <a href="mailto:pelle@akvavitjomtien.com" class="contact-card">
+                        <div class="contact-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="4" width="20" height="16" rx="2" />
+                                <path d="M22 7l-10 7L2 7" />
+                            </svg>
+                        </div>
+                        <strong>Email</strong>
+                        <span>pelle@akvavitjomtien.com</span>
+                    </a>
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 6v6l4 2" />
+                            </svg>
+                        </div>
+                        <strong>Hours</strong>
+                        <span>Daily 10 AM – 11 PM<br>(Kitchen closes 10 PM)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ FOOTER ═══════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/Logo akvavit.jpg" alt="Akvavit Logo" class="footer-logo">
+                    <p>Scandinavian Beachside Dining<br>Since the heart of Jomtien Beach, Pattaya</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigate</h4>
+                    <a href="#about">About</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#philosophy">Our Story</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#entertainment">Events</a>
+                    <a href="#reservation">Reservations</a>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>Jomtien Beach Road, Soi 3<br>Pattaya, Chon Buri 20150<br>Thailand</p>
+                    <p><a href="tel:038233672">038 233 672</a></p>
+                    <p><a href="mailto:pelle@akvavitjomtien.com">pelle@akvavitjomtien.com</a></p>
+                </div>
+                <div class="footer-hours">
+                    <h4>Opening Hours</h4>
+                    <p>Monday – Sunday<br>10:00 AM – 11:00 PM</p>
+                    <p class="hours-note">Kitchen closes at 10:00 PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Akvavit Grill & Bar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════ STICKY CTA (Mobile) ═══════════════════ -->
+    <a href="#reservation" class="sticky-cta" id="sticky-cta">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+            <line x1="16" y1="2" x2="16" y2="6" />
+            <line x1="8" y1="2" x2="8" y2="6" />
+            <line x1="3" y1="10" x2="21" y2="10" />
+        </svg>
+        <span>Book a Table</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
